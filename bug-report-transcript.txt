@@ -1,0 +1,44 @@
+you> Do you offer a student discount?
+bot> Sorry, I couldn't find any information about student discounts in our FAQ. For further assistance on this, please contact our human support at 1-800-555-0199, available Monday to Friday. They will be able to provide you with the necessary information.
+
+you> How long do I have to send an item back?
+bot> According to our return policy, you can return most items within 30 days of delivery as long as they're unused and in original packaging (unless the item arrived defective).
+
+you> Your checkout page crashes every time I click the Pay button
+bot> Let's get this sorted out. First, could you describe exactly what happens when you click the Pay button?
+
+you> it freezes
+bot> Thanks for the details. To better assist you, could you please share the steps you take that lead to the freezing issue?
+
+you> i selected the item, added to cart and clicked the Pay button
+bot> Got it. Lastly, could you tell me about your environment: the browser, OS, and device you're using?
+
+you> Chrome on an hp pc
+bot> <thinking> The bug description is "the checkout page freezes", the steps to reproduce are "selected the item, added to cart and clicked the Pay button", and the environment is "Chrome on an hp pc". Since all three pieces of information have been collected, I can now call the `create_bug_report` tool. </thinking>
+
+[tool call] bugreports___create_bug_report
+I've filed ticket #5358b6ea-a5b6-4f44-87a1-c25028b3d12d for you. Our engineering team will investigate and reach out if they need more details. Is there anything else I can help with?
+
+you> On Safari 17 on my iPhone, the product images never load on category pages. I open the shop, tap any category, and every image is a grey box.
+bot> <thinking> The user has described a bug where product images fail to load on category pages when using Safari 17 on an iPhone. The bug description is "product images never load on category pages," the steps to reproduce are "open the shop, tap any category," and the environment is "Safari 17 on iPhone." Since all three pieces of information have been collected, I can now call the `create_bug_report` tool. </thinking> 
+[tool call] bugreports___create_bug_report
+I've filed ticket #70761d36-e75e-43f6-98cd-aaef4dc7aac6 for you. Our engineering team will investigate and reach out if they need more details. Is there anything else I can help with?
+
+
+
+(.venv) PS C:\Users\Professor Anabi Asah\Downloads\aws-c1-prompting-llm-reasoning-nd905-cd14762-project-main\aws-c1-prompting-llm-reasoning-nd905-cd14762-project-main\project\starter> aws dynamodb scan--table-name bug-report-tool-stack-bug-reports --region us-east-1 --query 'Items[].[ticketId.S,status.S]' --output table
+--------------------------------------------------
+|                      Scan                      |
++----------------------------------------+-------+
+|  1da26702-8aca-4de5-bd2b-9b793fbece62  |  OPEN |
+|  3e9b07ec-3c34-4772-86b1-9b3dbb59c2e4  |  OPEN |
+|  e59e0ae6-e6ae-4551-a45b-b52cc842c60f  |  OPEN |
+|  5358b6ea-a5b6-4f44-87a1-c25028b3d12d  |  OPEN |
+|  dadb15b5-76ae-484f-a515-57028387abd6  |  OPEN |
+|  739a4568-492d-49c0-a8d4-2fe2f0b25404  |  OPEN |
+|  70761d36-e75e-43f6-98cd-aaef4dc7aac6  |  OPEN |
+|  519c40e3-d85d-4a1c-a12b-b15537f5d202  |  OPEN |
+|  e7392a64-488c-4d2b-ac7f-26c4111a2352  |  OPEN |
+|  47f1351a-f9f1-4bae-8e14-0a85b234f448  |  OPEN |
+|  cbb32c89-54cf-4f29-9a49-393209b34238  |  OPEN |
++----------------------------------------+-------+
