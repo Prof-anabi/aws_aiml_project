@@ -1,0 +1,6 @@
+The first harness call I made, I did not disable memory so subsequent prompt updates yielded similar results. So I cleaned and recreated the resources, at this time, adding the "memory={"disabled": {}}" line to the harness call.
+Between runs, I refined the chatbot responses to make them more user-focused. 
+I also added a helpful explanation to clarify what the user's request might mean, while avoiding assumptions about information that was not available. 
+For requests that could not be answered from the available information, I changed the response to provide a clear and professional handoff to human support.
+On the first run, a bug ticket was filed even with incomplete information so I had to alter the system prompt with an explicit instrucion to call the "create_bug_report" tool only when all three requirements has been provided.
+Through these refinements in my system prompt, I was able to achieve a prompt that classifies a user prompt into the three categories namely bug report, platform question and handing off to a human agent for anything else.
